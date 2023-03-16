@@ -8,42 +8,32 @@ Here's a quick guidance:
 
 ## For Linux
 
-    1. Click the `Files` link in the environment page:
+1. Click the `Files` link in the environment page:
 
-        ![image](https://user-images.githubusercontent.com/3674549/225764683-31d92d75-c600-459c-9194-3d142ec9e837.png)
+    ![image](https://user-images.githubusercontent.com/3674549/225764683-31d92d75-c600-459c-9194-3d142ec9e837.png)
 
-    1. Find the `LogFiles` entry, and click on the `href`:
+1. Find the `LogFiles` entry, and click on the `href`:
 
-        ![image](https://user-images.githubusercontent.com/3674549/225764905-34899b16-b7e6-4ecd-9f31-ce89bb20dc47.png)
+    ![image](https://user-images.githubusercontent.com/3674549/225764905-34899b16-b7e6-4ecd-9f31-ce89bb20dc47.png)
 
-    1. Find the `Application` entry, and click on the `href`:
+1. Find the `Application` entry, and click on the `href`:
 
-        ![image](https://user-images.githubusercontent.com/3674549/225765039-47fd13cb-13f9-41e4-906c-7f7d9a474ff1.png)
+    ![image](https://user-images.githubusercontent.com/3674549/225765039-47fd13cb-13f9-41e4-906c-7f7d9a474ff1.png)
 
-    1. Click to download the `csv` file:
+1. Click to download the `csv` file:
 
-        ![image](https://user-images.githubusercontent.com/3674549/225765192-09931a96-a07e-41e7-8604-18c588d4b665.png)
+    ![image](https://user-images.githubusercontent.com/3674549/225765192-09931a96-a07e-41e7-8604-18c588d4b665.png)
 
-    Analyze the result.
+Analyze the result.
 
 ## For Windows:
 
-    Similar steps could be taken as on Linux. Here's an alternative:
+Similar steps could be taken as on Linux. Here's an alternative:
 
-    1. Go to Debug console
+1. Go to Debug console
 
-    1. Navigate to `LogFiles/Application`
+1. Navigate to `LogFiles/Application`
 
-    1. Edit or download the file
+1. Edit or download the file
 
-        ![image](https://user-images.githubusercontent.com/3674549/225766850-f1e02368-fca1-4c00-8755-bbd6e65e7fa8.png)
-
-
-
-
-        
-
-
-
-
-
+    ![image](https://user-images.githubusercontent.com/3674549/225766850-f1e02368-fca1-4c00-8755-bbd6e65e7fa8.png)
