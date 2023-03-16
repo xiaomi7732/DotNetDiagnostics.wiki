@@ -6,7 +6,7 @@ Here's a quick guidance:
 
     ![image](https://user-images.githubusercontent.com/3674549/225764492-f67bca19-a7b7-4a7b-9662-980885fb56be.png)
 
-1. For Linux:
+## For Linux
 
     1. Click the `Files` link in the environment page:
 
@@ -26,7 +26,7 @@ Here's a quick guidance:
 
     Analyze the result.
 
-1. For Windows:
+## For Windows:
 
     Similar steps could be taken as on Linux. Here's an alternative:
 
