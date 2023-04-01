@@ -2,7 +2,8 @@ Welcome to the DotNetDiagnostics wiki!
 
 ## Diagnostics Tools
 
-    * [Expose endpoint for dotnet-counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Expose-endpoint-for-dotnet-counters)
+* [Expose endpoint for dotnet-counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Expose-endpoint-for-dotnet-counters)
+
 // TODO: Add posts about the tools
 
 ## Sinks
