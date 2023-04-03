@@ -7,7 +7,7 @@ First, decide how to authenticate to Azure Storage. Two approaches are supported
     1. Connection string - Sets a connection string to the Azure Blob Storage. It's easy to use, but not as secure.
     2. Passwordless - Uses `DefaultAzureCredential` for authorization. It's more secure but has a bit of a learning curve.
 
-We will use connection string in this post for simplicity and later show how to use passwordless authorization. If you prefer to follow an example, check out [here](/examples/WebAPIExample).
+We will use connection string in this post for simplicity and later show how to use passwordless authorization. If you prefer to follow an example, check out [here](/xiaomi7732/DotNetDiagnostics/examples/WebAPIExample).
 
 ### Using connection string
 
