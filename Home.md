@@ -2,15 +2,15 @@ Welcome to the DotNetDiagnostics wiki!
 
 ## Diagnostics Tools
 
-* [Expose endpoint for dotnet-counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Expose-endpoint-for-dotnet-counters)
+### [Expose endpoint for dotnet-counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Expose-endpoint-for-dotnet-counters)
 
 // TODO: Add posts about the tools
 
 ## Sinks
 
-* [DotNet Counters Local File Sink](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/How-to-add-local-file-sink-for-dotnet-counters)
-    * [Get the csv file for analysis from Azure Web Apps](./Counters-Local-File-Sinks:-how-to-get-file-from-App-Service)
+### [DotNet Counters Local File Sink](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/How-to-add-local-file-sink-for-dotnet-counters)
+* [Get the csv file for analysis from Azure Web Apps](./Counters-Local-File-Sinks:-how-to-get-file-from-App-Service)
 
-* [Using Azure Blob for DotNet Counters Data File Output](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Using-Azure-Blob-for-Data-File-Output)
+### [Using Azure Blob for DotNet Counters Data File Output](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Using-Azure-Blob-for-Data-File-Output)
 
-* [Using Application Insights for DotNet Counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Using-Application-Insights-Data-Output)
+### [Using Application Insights for DotNet Counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Using-Application-Insights-Data-Output)
