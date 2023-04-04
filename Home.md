@@ -4,8 +4,6 @@ Welcome to the DotNetDiagnostics wiki!
 
 ### [Expose endpoint for dotnet-counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Expose-endpoint-for-dotnet-counters)
 
-// TODO: Add posts about the tools
-
 ## Sinks
 
 ### [DotNet Counters Local File Sink](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/How-to-add-local-file-sink-for-dotnet-counters)
