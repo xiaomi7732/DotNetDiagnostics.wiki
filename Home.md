@@ -12,3 +12,5 @@ Welcome to the DotNetDiagnostics wiki!
     * [Get the csv file for analysis from Azure Web Apps](./Counters-Local-File-Sinks:-how-to-get-file-from-App-Service)
 
 * [Using Azure Blob for DotNet Counters Data File Output](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Using-Azure-Blob-for-Data-File-Output)
+
+* [Using Application Insights for DotNet Counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Using-Application-Insights-Data-Output)
