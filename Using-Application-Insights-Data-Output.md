@@ -1,7 +1,14 @@
 
 If you want to output data to application insights, you can use NuGet Package [OpenDotNetDiagnostics.Counters.Sinks.ApplicationInsights](https://www.nuget.org/packages/OpenDotNetDiagnostics.Counters.Sinks.ApplicationInsights) to do so.
 
+For example, this is how it looks like of the memory usage (working set) at the beginning of an application
+
 ![image](https://user-images.githubusercontent.com/3674549/229653368-288ad8d3-6de1-45d1-9564-cd67313ad633.png)
+
+And this is another instance of querying the last 24 hours for the working set, get the max value every 30 minutes:
+
+![image](https://user-images.githubusercontent.com/3674549/230657554-e0daa99f-fee7-49c6-be86-673270f4f28e.png)
+
 
 Here's how to use it.
 
