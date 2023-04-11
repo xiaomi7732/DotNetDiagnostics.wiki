@@ -16,4 +16,4 @@ Welcome to the DotNetDiagnostics wiki!
 ## Dispatchers
 
 ### JobDispatcher.AzureBlobs
-* [How to run dotnet counters in multiple instances](/xiaomi7732/DotNetDiagnostics/wiki/How-to-run-dotnet-counters-in-multipe-instances)
+* [How to run dotnet counters in multiple instances](/xiaomi7732/DotNetDiagnostics/wiki/How-to-run-dotnet-counters-in-multiple-instances)
