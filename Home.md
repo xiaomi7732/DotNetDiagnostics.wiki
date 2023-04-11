@@ -12,3 +12,7 @@ Welcome to the DotNetDiagnostics wiki!
 ### [Using Azure Blob for DotNet Counters Data File Output](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Using-Azure-Blob-for-Data-File-Output)
 
 ### [Using Application Insights for DotNet Counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Using-Application-Insights-Data-Output)
+
+## Dispatchers
+
+* [How to run dotnet counters in multiple instances](/xiaomi7732/DotNetDiagnostics/wiki/How-to-run-dotnet-counters-in-multipe-instances)
