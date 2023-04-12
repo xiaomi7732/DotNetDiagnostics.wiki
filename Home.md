@@ -53,7 +53,7 @@ And that builds a pipeline like this:
 
 ![image](https://user-images.githubusercontent.com/3674549/231313402-528508c5-0233-44eb-8d67-5d94b8bc586d.png)
 
-
+For more details about how to use it, check out the wikis below:
 
 ## Diagnostics Tools
 
