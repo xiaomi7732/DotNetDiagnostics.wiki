@@ -55,7 +55,7 @@ And that builds a pipeline like this:
 
 For more details about how to use it, check out the wikis below:
 
-## Diagnostics Tools
+## Diagnostics Tools Pipeline
 
 ### [Expose endpoint for dotnet-counters](https://github.com/xiaomi7732/DotNetDiagnostics/wiki/Expose-endpoint-for-dotnet-counters)
 
