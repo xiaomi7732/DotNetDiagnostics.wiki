@@ -2,21 +2,21 @@ Welcome to the DotNetDiagnostics wiki!
 
 ## Understand different parts in this project
 
-### Pipeline:
+### Pipeline
 
 * An infrastructure from **inputting**, **processing** to **outputting** the result.
 ![image](https://user-images.githubusercontent.com/3674549/231311829-9900e9d5-fd81-42e1-820f-e3b87f4de535.png)
 
 * One pipeline will be responsible for controlling all aspects of a dotnet tools. For example, a pipeline for `dotnet-counters`.
 
-### Triggers:
+### Triggers
 
 * A mean for the pipeline to start processing. For example, `process startup trigger for dotnet-counters` enables `dotnet-counters` at the beginning of the application.
 * An http endpoint could be treated as a special case of a manual trigger.
 * A pipeline can have multiple triggers.
 * Triggers are easy to extend to hook up with other systems - alert trigger for example.
 
-### Sinks:
+### Sinks
 * A destination for the data. For example, `Application Insights sink for dotnet-counters` holds the metrics in `Application Insights`.
 * Multiple sinks could be configured to work simultaneously.
 * Sinks are easy to extend to output data to other systems - Elastic Search for example.
