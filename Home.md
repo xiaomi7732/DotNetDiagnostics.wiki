@@ -33,13 +33,16 @@ Welcome to the DotNetDiagnostics wiki!
 We use dependency injects to putting up the pipeline by code, for example:
 
 ```csharp
-builder.Services.AddDotNetCounters()  // Start the builder for the pipeline
-    .WithProcessStartTrigger()        // Add a trigger to enable dotnet-counters at the beginning of the application
-    .WithAzureBlobJobDispatcher()     // Add job dispatcher so that it will work in multiple-instance environment
-    .WithLocalFileSink()              // Add a sink of local file
-    .WithAzureBlobSink()              // Add a sink of Azure Blob
-    .WithApplicationInsightsSink()    // Add a sink of Application Insights.
-    .Register();                      // Register it.
+// Start the builder for the pipeline
+builder.Services.AddDotNetCounters(pipeline => {
+    pipeline.AddProcessStartTrigger()        // Add a trigger to enable dotnet-counters at the beginning of the application
+        .AddAzureBlobJobDispatcher()     // Add job dispatcher so that it will work in multiple-instance environment
+        .AddLocalFileSink()              // Add a sink of local file
+        .AddAzureBlobSink()              // Add a sink of Azure Blob
+        .AddApplicationInsightsSink()    // Add a sink of Application Insights.
+});  
+    
+    
 
 // Register services for Application Insights, this is required for the app insights sink to work.
 builder.Services.AddApplicationInsightsTelemetry();
